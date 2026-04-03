@@ -1,0 +1,22 @@
+.banner {
+  padding: 180px 0;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.3)),
+    url("../../images/landscape.jpeg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 60px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 28px;
+  opacity: 0.9;
+  margin: 20px 0;
+}
